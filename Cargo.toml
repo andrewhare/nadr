@@ -1,4 +1,5 @@
 [workspace]
+license = "Apache-2.0"
 resolver = "3"
 members = [
   "crates/nadr-ir",
